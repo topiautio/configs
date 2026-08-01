@@ -1,0 +1,11 @@
+# Paths relative to XDG_CONFIG_HOME.
+kdeglobals
+kglobalshortcutsrc
+kwinrc
+kwinrulesrc
+ksplashrc
+plasma-localerc
+plasma-org.kde.plasma.desktop-appletsrc
+plasmarc
+plasmashellrc
+powerdevilrc

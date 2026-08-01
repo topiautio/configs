@@ -1,0 +1,12 @@
+[AC][Performance]
+PowerProfile=balanced
+
+[Battery][Performance]
+PowerProfile=power-saver
+
+[BatteryManagement]
+BatteryCriticalLevel=10
+BatteryLowLevel=20
+
+[LowBattery][Performance]
+PowerProfile=power-saver
